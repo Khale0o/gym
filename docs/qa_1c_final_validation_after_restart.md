@@ -10,7 +10,7 @@ This document records the final QA validation status after the machine restart. 
 
 ### `flutter test --reporter expanded`
 
-Status: timed out in the previous Codex-run validation attempt.
+Status: timed out in the previous automated validation run.
 
 The timeout is documented as likely related to local tooling or the test harness state, because the app runs and the web build succeeds. The timeout should still be investigated separately if automated test completion is required before release.
 

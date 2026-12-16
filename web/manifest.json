@@ -1,11 +1,11 @@
 {
-    "name": "gymsaas",
+    "name": "Apex Gym",
     "short_name": "gymsaas",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "A Flutter gym management prototype for check-ins, memberships and front-desk operations.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -4,3 +4,6 @@ build/
 android/.gradle/
 ios/Pods/
 *.log
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
