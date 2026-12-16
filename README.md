@@ -1,8 +1,10 @@
-# APEX GymSaaS
+# Apex Gym
 
-A Flutter-based gym management dashboard and member experience prototype for a premium fitness brand. The project presents a polished admin panel for operations, member management, check-ins, finance snapshots, and AI-assisted coaching concepts.
+[Open the member app](https://apex-gym-system.firebaseapp.com/#/member-app)
 
-This repository is currently a prototype/demo, not a production-ready SaaS application.
+Flutter prototype for a gym reception desk and member app. A staff member can look up a member, record a visit and review occupancy or sales. Riverpod connects screens to application state and go_router separates staff and member navigation.
+
+This repository contains the prototype. Use a dedicated test environment and sample records for local development. See the [engineering review](PROJECT_REVIEW.md) for limitations and release checks.
 
 ## Project Overview
 
@@ -168,20 +170,6 @@ Important notes:
 - Add logging, crash reporting, analytics, and monitoring
 - Harden AI integration with explicit backend availability and fallback messaging
 
-## Developer Notes
+## Development status
 
-- UI consistency is one of the strongest parts of this codebase.
-- The architecture is understandable and easy to navigate for a small team.
-- The current implementation is suitable for demos, investor previews, internal concept validation, or a foundation for a more serious rebuild.
-- Before shipping, the app should go through a production hardening phase focused on authentication, data integrity, backend boundaries, testing, and operational safeguards.
-
-## Status
-
-Prototype / Demo
-
-Recommended usage today:
-
-- UI showcase
-- Product concept demo
-- Internal experimentation
-- Foundation for future production refactor
+The public build is a prototype. Validate identity, access rules, data integrity and reporting against an isolated test environment before using any real member information.
